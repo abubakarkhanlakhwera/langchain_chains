@@ -1,36 +1,28 @@
-# Langchain Chains
+# LangChain Chains Practice
 
-LangChain chain examples for prompt orchestration and Python-based LLM workflows.
+LangChain examples for prompt orchestration, message handling, output parsing, and structured LLM workflows.
 
-## Overview
+## Purpose
 
-This is a AI/ML learning and prototype repository. It is part of my broader GitHub portfolio showing hands-on work across AI, web development, automation, and software engineering fundamentals.
+LLM apps need more than one prompt: they need model wrappers, message handling, parsing, and controlled outputs. This repo practices those building blocks through focused LangChain examples.
 
-## What It Demonstrates
+## What This Shows
 
-- Practical implementation and experimentation rather than only theory.
-- Familiarity with the repository's core stack and development workflow.
-- Iterative learning through small projects, exercises, or prototypes.
+- LangChain chain composition
+- Prompt/message structure
+- Output parsers and structured results
 
-## Tech Stack
+## Stack
 
-- Primary language: Python
-- Topics: langchain, llm, python
-
-## Repository Structure
-
-- Top-level folders: chains, langchain_models, messages, output_parser, prompts, with_structure_output
-- Top-level files: .gitignore, readme.md, requirements.txt
-
-## Status
-
-This is a learning/prototype repository kept public to show practice, experimentation, and growth.
+- Python
+- LangChain
+- LLMs
 
 ## Next Improvements
 
-- Add screenshots, sample outputs, or a short demo where relevant.
-- Expand setup instructions for local development.
-- Document the main learning outcome, architecture, and edge cases.
+- Add an index of examples
+- Add sample inputs/outputs
+- Document required environment variables safely
 
 ## Author
 
